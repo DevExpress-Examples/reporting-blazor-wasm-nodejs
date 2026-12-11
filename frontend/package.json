@@ -10,9 +10,9 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@devexpress/analytics-core": "^23.2.5",
-    "devexpress-reporting": "^23.2.5",
-    "devextreme": "^23.2.5",
+    "@devexpress/analytics-core": "^26.1.7",
+    "devexpress-reporting": "^26.1.7",
+    "devextreme": "^26.1.7",
     "react": "^18.2.0",
     "react-dom": "^18.2.0"
   },

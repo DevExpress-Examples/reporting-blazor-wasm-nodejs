@@ -64,7 +64,7 @@ const app = express();
 app.use(cors());
 
 app.get('/DXXRDV', async (req, res) => {
-    const requestArgs = { ...req.query, keys: Object.keys(req.query).join(',') };
+    const requestArgs = { ...req.query, httpMethod: req.method, keys: Object.keys(req.query).join(',') };
     const response = {};
     await exports.WasmAdapter.ProcessViewerRequestAsync(requestArgs, response);
     res.header('Content-Type', "application/json");
@@ -75,7 +75,7 @@ app.use(bodyParser.urlencoded({ extended: false }));
 app.use(bodyParser.json());
 
 app.post('/DXXRDV', async (req, res) => {
-    const requestArgs = { ...req.body, keys: Object.keys(req.body).join(',') };
+    const requestArgs = { ...req.body, httpMethod: req.method, keys: Object.keys(req.body).join(',') };
     const response = {};
     await exports.WasmAdapter.ProcessViewerRequestAsync(requestArgs, response);
 
@@ -95,7 +95,7 @@ app.post('/DXXRDV', async (req, res) => {
 });
 
 app.post('/DXXRD', async (req, res) => {
-    const requestArgs = { ...req.body, keys: Object.keys(req.body).join(',') };
+    const requestArgs = { ...req.body, httpMethod: req.method, keys: Object.keys(req.body).join(',') };
     const response = {};
     await exports.WasmAdapter.ProcessDesignerRequestAsync(requestArgs, response);
     res.header('Content-Type', "application/json");
@@ -103,7 +103,7 @@ app.post('/DXXRD', async (req, res) => {
 });
 
 app.post('/DXXQB', async (req, res) => {
-    const requestArgs = { ...req.body, keys: Object.keys(req.body).join(',') };
+    const requestArgs = { ...req.body, httpMethod: req.method, keys: Object.keys(req.body).join(',') };
     const response = {};
     await exports.WasmAdapter.ProcessQueryBuilderRequestAsync(requestArgs, response);
     res.header('Content-Type', "application/json");

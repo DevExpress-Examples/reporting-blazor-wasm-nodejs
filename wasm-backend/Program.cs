@@ -69,7 +69,8 @@ public partial class WasmAdapter {
             }
         }
 
-        var result = await requestManager.ProcessRequestAsync(query);
+        string httpMethod = request?.GetPropertyAsString("httpMethod");
+        var result = await requestManager.ProcessRequestAsync(query, httpMethod);
 
         if(result is IJsonContentResult json) {
             response.SetProperty("data", json.Stringify());

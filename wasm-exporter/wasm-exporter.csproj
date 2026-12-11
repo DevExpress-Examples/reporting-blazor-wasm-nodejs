@@ -8,9 +8,10 @@
     <WasmAppDir>./result</WasmAppDir>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="DevExpress.Drawing.Skia" Version="26.1.*-*" />
-    <PackageReference Include="DevExpress.Reporting.Core" Version="26.1.*-*" />
+    <PackageReference Include="DevExpress.Drawing.Skia" Version="26.1.7" />
+    <PackageReference Include="DevExpress.Reporting.Core" Version="26.1.7" />
     <PackageReference Include="HarfBuzzSharp.NativeAssets.WebAssembly" Version="*" />
+    <PackageReference Include="Microsoft.Extensions.Validation" Version="10.0.16" />
     <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
     <PackageReference Include="SkiaSharp.HarfBuzz" Version="*" />
     <PackageReference Include="SkiaSharp.NativeAssets.WebAssembly" Version="*" />
