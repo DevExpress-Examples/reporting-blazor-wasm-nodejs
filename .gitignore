@@ -1,2 +1,10 @@
-## Examples Web 
+## Examples Web
 **/result/**/*
+
+## Visual Studio and build output
+.vs/
+**/bin/
+**/obj/
+
+## Node.js
+**/node_modules/
